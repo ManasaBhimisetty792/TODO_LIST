@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ToDo App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app">
+        <h1>Task Dashboard</h1>
+        <div class="top">
+            <span id="clock"></span>
+            <span id="status"></span>
+        </div>
+        <input id="taskInput" type="text" placeholder="Enter Task....">
+        <button onclick="addTask()">Add</button>
+        <ul id="list">
+        </ul>
+        <div class="footer">
+            <button onclick="clearTasks()">Clear</button>
+            <button onclick="location.reload()">Reload</button>
+            <button onclick="window.open('https://www.google.com')">Google</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
